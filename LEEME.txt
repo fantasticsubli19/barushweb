@@ -1,0 +1,15 @@
+SITIO WEB — POR UN DERECHO DIGNO EN MÉXICO A.C.
+
+Para probar: descomprime el ZIP y abre index.html en tu navegador.
+Para publicar: sube la carpeta completa (index.html + assets) a cualquier hosting estático (Netlify, GitHub Pages, etc.).
+
+QUÉ INCLUYE
+- Página institucional, servicios, quiénes somos, abogado, cómo funciona y preguntas frecuentes.
+- Formulario que arma el mensaje y abre WhatsApp (55 66 21 92 54); la persona lo revisa y lo envía. El sitio NO guarda datos.
+- Botón flotante de WhatsApp, teléfono, aviso de privacidad (BORRADOR).
+
+PENDIENTE ANTES DE PUBLICAR
+1. Revisar y aprobar el aviso de privacidad; completar [domicilio] y [correo para derechos ARCO].
+2. Agregar enlaces reales a las páginas de Facebook.
+3. Opcional: domicilio y horario del consultorio.
+4. Seguimiento de folios: requiere backend seguro (base de datos cifrada, autenticación, bitácora). Se retiró de esta versión para no mostrar una función falsa.
